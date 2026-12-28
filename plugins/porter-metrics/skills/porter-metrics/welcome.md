@@ -35,7 +35,7 @@ Check `profile.get` first: anything already there is a question you don't ask.
 - **Never ask what you can infer — and save what you inferred.** If they gave the
   website and you read it, don't then ask the industry — tell them what you found
   and let them correct it. "Looks like you're in outdoor gear — right?" beats a
-  fourth question. Then call `profile.set` with it, in that same turn. An
+  fourth question. Then call `profile.set` with it. An
   inference you don't persist is the same question again next session, which is
   the whole thing this avoids.
 
