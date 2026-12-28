@@ -26,6 +26,13 @@ against real data and returns its preview; `preview_report` is for any other
 report. Find an empty chart before the user does: a broken report shared with a
 client costs more than the milestone was worth.
 
+**The PDF and the preview show at most 10 rows per table.** The web report shows
+every row; the PDF (and the scheduled email's PDF) shows the first 10 of each
+table body, with its totals row. A `print_rows_trimmed` warning names each table
+that was cut — it is not missing data. If the user needs a table whole in the PDF
+(a KPI tracker, every metric), mark it `<table data-porter-print-rows="all">` and
+re-upload.
+
 **The schedule is the sticky part.** A one-off report gets looked at once. One
 that arrives every Monday makes Porter part of their week — the highest-value
 single step in this flow.
