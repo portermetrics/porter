@@ -11,7 +11,8 @@ commit made directly in this repo is not merged with the source — it is
 
 | You want to change… | Edit this, in `porter-mcp-server` |
 |---|---|
-| What the skill teaches Claude | `skill/porter-metrics/SKILL.md` — the canonical source |
+| What the plugin teaches Claude | `skill/plugin/plugins/<plugin>/skills/…` |
+| The skill the website serves at `/skill.zip` | `skill/porter-metrics/` |
 | The plugin manifests, README or MCP config | `skill/plugin/…` |
 
 Then run `python scripts/build_skill_plugin.py`, bump the `version` in **both**

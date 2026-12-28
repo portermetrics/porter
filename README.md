@@ -19,7 +19,7 @@
 
 Ask Claude about your Facebook, Google, TikTok, LinkedIn or GA4 numbers in plain
 language and get real answers from your own accounts. Build a shareable report,
-schedule a weekly export, even generate ad creative — all inside the chat.
+schedule a weekly export — all inside the chat.
 
 [Install](#install-in-two-minutes) · [What you can ask](#what-you-can-ask) · [Connecting your accounts](#connecting-your-accounts) · [Your data & privacy](#your-data--privacy) · [Help](#getting-help)
 
@@ -87,7 +87,6 @@ Once it's installed, just talk to Claude the way you'd brief a teammate:
 | *"Build me a shareable dashboard for this client."* | Creates a **hosted report** at a link you can send. |
 | *"Email that report to the team every Monday at 9am."* | Sets up a recurring, automated send. |
 | *"Pause the campaigns with a CPA over $40."* | Runs the action on the platform (after checking with you). |
-| *"Generate a short product video with a voiceover for this ad."* | Creates the creative for you. |
 | *"I don't see any of my accounts."* | Walks you through connecting your first one. |
 
 If Porter can do it, you can ask for it in words — no menus, no exports, no
@@ -140,14 +139,14 @@ Porter is built right into Claude, so the fastest help is Claude itself:
 
 <sub>For the curious — you don't need any of this to use the plugin.</sub>
 
-This repository is a Claude plugin **marketplace** with one plugin,
-`porter-metrics`, which bundles:
+This repository is a Claude plugin **marketplace**. Its `porter-metrics` plugin bundles:
 
 - **`.mcp.json`** — connects Claude to the Porter MCP server at
-  `https://mcp.portermetrics.com/mcp` (secure sign-in handled automatically).
-- **`skills/porter-metrics/`** — the instructions that teach Claude to use Porter
-  correctly, including how to guide you through connecting an account or allowing
-  Porter's domain if that's ever needed.
+  `https://mcp.portermetrics.com/lite-mcp` (secure sign-in handled automatically).
+- **`skills/`** — how to use Porter and work with each platform: reports, audits,
+  campaign changes and fixes. Claude opens each one only when your request needs it.
+- **`commands/`** — shortcuts such as a weekly report or budget pacing.
+- **`agents/`** — a marketing analyst, and a reviewer for changes before they go live.
 
 ```text
 porter/
@@ -155,7 +154,9 @@ porter/
 └── plugins/porter-metrics/
     ├── .claude-plugin/plugin.json      # the plugin manifest
     ├── .mcp.json                       # the Porter MCP connection
-    └── skills/porter-metrics/SKILL.md  # how Claude uses Porter
+    ├── skills/                         # how Claude uses Porter
+    ├── commands/
+    └── agents/
 ```
 
 ---

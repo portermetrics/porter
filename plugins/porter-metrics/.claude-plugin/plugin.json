@@ -1,9 +1,9 @@
 {
   "name": "porter-metrics",
   "displayName": "Porter Metrics",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "license": "LicenseRef-Proprietary",
-  "description": "See all your marketing in one conversation with the Porter connector. Compare spend, traffic and sales across Google Ads, Meta Ads, GA4, Shopify and 25+ sources, build reports you can share, and manage campaigns with your approval.",
+  "description": "Build a weekly marketing report from Google Ads, Meta Ads, GA4 and Shopify. Compare ad spend, website sessions, orders and revenue with the previous period. Show channel-level performance separately from store totals to avoid double-counting sales.",
   "author": {
     "name": "Porter Metrics Inc",
     "url": "https://portermetrics.com",
@@ -11,11 +11,6 @@
   },
   "homepage": "https://mcp.portermetrics.com/install",
   "repository": "https://github.com/portermetrics/porter",
-  "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://portermetrics.com/en/privacy-policy/",
-  "termsOfServiceUrl": "https://portermetrics.com/en/tos/",
-  "supportUrl": "https://help.portermetrics.com/",
-  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp",
   "keywords": [
     "marketing-analytics",
     "marketing-reporting",
@@ -30,5 +25,10 @@
     "reporting",
     "roas"
   ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://portermetrics.com/en/privacy-policy/",
+  "termsOfServiceUrl": "https://portermetrics.com/en/tos/",
+  "supportUrl": "https://help.portermetrics.com/",
+  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp",
   "mcpServers": "./.mcp.json"
 }

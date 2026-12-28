@@ -10,15 +10,16 @@
       "name": "porter-metrics",
       "displayName": "Porter Metrics",
       "source": "./plugins/porter-metrics",
-      "version": "2.5.0",
-      "description": "See all your marketing in one conversation with the Porter connector. Compare spend, traffic and sales across Google Ads, Meta Ads, GA4, Shopify and 25+ sources, build reports you can share, and manage campaigns with your approval.",
+      "version": "2.6.0",
+      "description": "Build a weekly marketing report from Google Ads, Meta Ads, GA4 and Shopify. Compare ad spend, website sessions, orders and revenue with the previous period. Show channel-level performance separately from store totals to avoid double-counting sales.",
       "category": "marketing",
       "tags": [
-        "marketing",
-        "analytics",
-        "ads",
-        "reporting",
-        "mcp"
+        "marketing-analytics",
+        "marketing-reporting",
+        "google-ads",
+        "meta-ads",
+        "facebook-ads",
+        "ga4"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
       "repository": "https://github.com/portermetrics/porter"

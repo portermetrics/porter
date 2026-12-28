@@ -2,7 +2,7 @@
   "mcpServers": {
     "porter": {
       "type": "http",
-      "url": "https://mcp.portermetrics.com/mcp"
+      "url": "https://mcp.portermetrics.com/lite-mcp"
     }
   }
 }
