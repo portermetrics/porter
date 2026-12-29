@@ -13,9 +13,9 @@ Porter reads and manages the marketing accounts the user connects. Each main pla
 2. `connect_account(connector="<platform>")` returns an `authorization_url`. Give the user the link and wait: they sign in to that platform in the browser.
 3. When they confirm, `list_accounts(connector="<platform>")` shows the accounts. Offer one first question about their own data.
 
-An empty list means nothing is connected yet, not that Porter is broken. Accounts marked `available` have not been used in Porter yet. Querying one takes a place in the user's plan, so say it and ask first.
+Without `query`, an empty list means there are no accounts to use yet, not that Porter is broken; the `hint` says why. Accounts marked `available` have not been used in Porter yet. Querying one takes a place in the user's plan, so say it and ask first.
 
-`whoami` answers whose account this is, which plan is active and how much of the free plan is used. It accepts `whoami(skill="porter-metrics@2.6.3")` and then also says whether a newer version of this plugin exists.
+`whoami` answers whose account this is, which plan is active and how much of the free plan is used.
 
 ## Which one do they need
 

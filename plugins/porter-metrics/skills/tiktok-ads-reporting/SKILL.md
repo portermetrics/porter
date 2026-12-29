@@ -31,7 +31,7 @@ Names work with or without the `tiktok_ads_` prefix. For anything else, search `
 
 ## Dates and failures
 
-`date_range` is `{"preset": "last_30_days"}` or `{"from": "2026-01-01", "to": "2026-03-31"}`. `compare_date_range` adds the previous period. When the user gives dates, use exactly those dates and not a preset.
+`date_range` is `{"preset": "last_30_days"}` or `{"from": "2026-01-01", "to": "2026-03-31"}`. To compare with the previous period, query each one. When the user gives dates, use exactly those dates and not a preset.
 
 If a query fails, retry it once. If it fails again, remove the last field you added. When even one metric alone fails, offer to reconnect the account; that is the user's step, and saved reports keep working.
 

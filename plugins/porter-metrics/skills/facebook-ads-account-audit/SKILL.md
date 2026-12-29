@@ -7,7 +7,7 @@ description: Audit a Facebook ad account - wasted spend, tired creatives with hi
 
 Work from data, at most six reads, then conclude. Independent reads can run together.
 
-1. **Trend**: `spend, impressions, clicks, frequency` and the account's result metric for the period, with `compare_date_range` for the previous one.
+1. **Trend**: `spend, impressions, clicks, frequency` and the account's result metric for the period, and a second query for the previous one.
 2. **Campaigns**: spend, results and cost per result by `campaign_name`.
 3. **Ads**: spend, frequency, CTR and results by `ad_name`, for the campaigns that hold most of the spend.
 4. **Audience and placement**: one query by age and gender, another by `publisher_platform` and `platform_position`.

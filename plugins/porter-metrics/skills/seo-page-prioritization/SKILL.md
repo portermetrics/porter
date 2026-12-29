@@ -275,7 +275,7 @@ Data reads run through `query_data`; actions run through `read_action`. Every ca
 | --- | --- | --- |
 | Connection check | `whoami` | none |
 | Find the properties | `list_accounts` | `connector` google-search-console or google-analytics-4 · `query` the domain |
-| Search performance | `query_data` | `connector` google-search-console · metrics `google_search_console_clicks` · `google_search_console_impressions` · `google_search_console_ctr` · `google_search_console_position` · dimensions `google_search_console_page` · `google_search_console_query` · `google_search_console_year_month` · `date_range` · `compare_date_range` |
+| Search performance | `query_data` | `connector` google-search-console · metrics `google_search_console_clicks` · `google_search_console_impressions` · `google_search_console_ctr` · `google_search_console_position` · dimensions `google_search_console_page` · `google_search_console_query` · `google_search_console_year_month` · `date_range`, one query per period |
 | Site behavior | `query_data` | `connector` google-analytics-4 · metrics `google_analytics_4_sessions` · `google_analytics_4_engagementRate` · `google_analytics_4_keyEvents` · dimension `google_analytics_4_landingPagePlusQueryString` · filter `google_analytics_4_sessionDefaultChannelGroup` eq Organic Search |
 | Keyword demand | `seo.dataforseo_labs_google_keyword_overview` | `keywords` · `location_name` · `language_code` |
 | Long tail | `seo.dataforseo_labs_google_keyword_suggestions` | `keyword` · `location_name` · `language_code` · `limit` |
