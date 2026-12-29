@@ -10,7 +10,7 @@ not in the target area but has shown interest in it. For a local service busines
 that is spend on people who can never buy.
 
 Read `positive_geo_target_type` per campaign via
-`execute_action("google_ads.campaign_list", …)` — it is a **setting**, not a
+`read_action("google_ads.campaign_list", …)` — it is a **setting**, not a
 metric, so it does not exist in `query_data`.
 
 When it is set to "Presence or interest", quantify the damage: segment spend by

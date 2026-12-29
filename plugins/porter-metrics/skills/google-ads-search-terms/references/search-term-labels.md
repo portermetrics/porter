@@ -6,7 +6,7 @@ need your judgment named explicitly.
 ## The call
 
 ```
-execute_action("google_ads_analysis.search_term_classifier", {
+read_action("google_ads_analysis.search_term_classifier", {
   "brand_terms": ["<brand>"], "competitor_terms": ["<rival>"], "geo_terms": ["<region>"],
   "date_range": {"preset": "last_month"}
 }, account_id="<id>")

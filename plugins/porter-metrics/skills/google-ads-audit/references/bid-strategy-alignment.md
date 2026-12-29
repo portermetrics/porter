@@ -10,7 +10,7 @@ are **fan-out corrupted**: the same field returns different values depending on
 the shape of the query. A tROAS reading 36 (3,600%) against a real ROAS of 1.2×
 is that artifact, not the account.
 
-Pull the true target with `execute_action("google_ads.campaign_list", …)`. From
+Pull the true target with `read_action("google_ads.campaign_list", …)`. From
 `query_data`, trust only `google_ads_campaign_bidding_strategy_type`.
 
 ## Units

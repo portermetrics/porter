@@ -15,7 +15,7 @@ Porter reads and manages the marketing accounts the user connects. Each main pla
 
 An empty list means nothing is connected yet, not that Porter is broken. Accounts marked `available` have not been used in Porter yet. Querying one takes a place in the user's plan, so say it and ask first.
 
-`whoami` answers whose account this is, which plan is active and how much of the free plan is used. It accepts `whoami(skill="porter-metrics@2.6.0")` and then also says whether a newer version of this plugin exists.
+`whoami` answers whose account this is, which plan is active and how much of the free plan is used. It accepts `whoami(skill="porter-metrics@2.6.1")` and then also says whether a newer version of this plugin exists.
 
 ## Which one do they need
 
@@ -59,7 +59,7 @@ An empty list means nothing is connected yet, not that Porter is broken. Account
 
 1. `list_actions(task="...")` finds the action by what it does. The catalog covers ad platforms, social networks, stores, CRM, email and more.
 2. `read_action` runs the ones that only read.
-3. Before `execute_action`, show the account, the item, the value now and the new value, and wait for a yes. One approval covers one change.
+3. Before `execute_action`, show the account, the item, the value now and the new value, and wait for a yes. One approval covers exactly what was shown: one change, or one campaign with its ad sets and ads. For a campaign, show its total budget and that it starts paused; activating it needs its own yes.
 4. Read the item again and tell the user how it ended up.
 
 Changing a budget or activating an ad spends money. Publishing and sending reach real people. Many platforms cannot recover what is deleted.

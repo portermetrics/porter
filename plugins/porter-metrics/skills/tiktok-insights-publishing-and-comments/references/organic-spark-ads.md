@@ -11,7 +11,7 @@ else's post.
 
 ### Generate — `tiktok_insights.post_authorize_set`
 
-1. `execute_action(action="tiktok_insights.video_list", params={"fields": "[\"item_id\",\"caption\",\"video_views\",\"is_ad\"]"})`
+1. `read_action(action="tiktok_insights.video_list", params={"fields": "[\"item_id\",\"caption\",\"video_views\",\"is_ad\"]"})`
    → pick the `item_id` ("my top video" = highest `video_views`; `is_ad: true` means it is
    already used in an ad).
 2. ```

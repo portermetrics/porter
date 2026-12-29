@@ -5,7 +5,7 @@
 `list_accounts(connector="tiktok-insights")` — the account IS the TikTok profile (one per
 authorization). `business_id` is filled in by Porter from the connection: never pass it.
 
-`execute_action(action="tiktok_insights.publish_settings_get")` — read once before writing:
+`read_action(action="tiktok_insights.publish_settings_get")` — read once before writing:
 - `max_video_post_duration_sec` (a longer video fails at publish time)
 - `comment_disabled` / `duet_disabled` / `stitch_disabled`: when `true` the account cannot
   enable that setting, so you may only send `disable_comment: true` (etc.)
@@ -50,7 +50,7 @@ post does not exist yet.
 ### Step 3 — poll until it lands
 
 ```
-execute_action(action="tiktok_insights.publish_status_get", params={"publish_id": "<share_id>"})
+read_action(action="tiktok_insights.publish_status_get", params={"publish_id": "<share_id>"})
 ```
 `data.status`:
 - `PROCESSING_DOWNLOAD` → TikTok is fetching and processing the file in its own queue. Usually

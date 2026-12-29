@@ -13,7 +13,7 @@ verdict on every candidate you were about to recommend.
 ## The call
 
 ```
-execute_action("google_ads_analysis.negative_keywords", {
+read_action("google_ads_analysis.negative_keywords", {
   "candidates": [{"text": "free", "match": "phrase"}, {"text": "jobs", "match": "phrase"}]
 }, account_id="<id>")
 ```

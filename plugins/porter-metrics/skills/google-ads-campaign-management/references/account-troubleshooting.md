@@ -57,7 +57,7 @@ To name it, call the connector action — note the underscore in the ref
 and that `customer_id` is required:
 
 ```
-execute_action(action="google_ads.customer_get",
+read_action(action="google_ads.customer_get",
                account_id=<the list_accounts id>,
                params={"customer_id": "<the ten-digit customer id>"})
 ```

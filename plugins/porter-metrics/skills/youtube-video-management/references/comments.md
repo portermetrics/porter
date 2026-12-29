@@ -3,7 +3,7 @@
 ### Step 1 — find the comment (1 unit per page)
 
 ```
-execute_action(action="youtube.comment_thread_list", account_id=..., params={
+read_action(action="youtube.comment_thread_list", account_id=..., params={
   "video_id": "<id>",
   "moderation_status": "published",   # or heldForReview / likelySpam: what waits for review
   "search_terms": "optional words",

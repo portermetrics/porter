@@ -16,13 +16,13 @@ params with `list_actions(task="…", connector="shopify")`. Admin API 2026-07; 
 | Activate / draft / archive many products | `shopify.product_bulk_update_status` | ≤50 `product_ids` or a `collection_id`; per-product results; confirm with the user before ARCHIVED |
 | "Delete" a product | `shopify.product_archive` | reversible; there is no hard delete |
 | Find products | `shopify.product_list` | Shopify search syntax (`status:active`, `vendor:Nike`, `tag:sale`, `price:<=25`); `after` for the next page |
-| Create / edit a collection, add products to it | `shopify.collection_create` / `collection_update` / `collection_add_products` | see shopify-collections-smart-vs-manual |
-| Check / set stock | `shopify.inventory_list` → `shopify.inventory_set` | see shopify-inventory-set-with-compare |
-| Discount code | `shopify.discount_create` | see shopify-discount-scoping |
-| Look up orders / customers | `shopify.order_list` / `order_get` / `customer_list` / `customer_get` | reads only; see shopify-orders-customers-lookup |
-| Online Store pages | `shopify.page_create` / `page_update` | see shopify-schema-page |
+| Create / edit a collection, add products to it | `shopify.collection_create` / `collection_update` / `collection_add_products` | see `references/collections-smart-vs-manual.md` |
+| Check / set stock | `shopify.inventory_list` → `shopify.inventory_set` | see `references/inventory-set-with-compare.md` |
+| Discount code | `shopify.discount_create` | see `references/discount-scoping.md` |
+| Look up orders / customers | `shopify.order_list` / `order_get` / `customer_list` / `customer_get` | reads only; see the shopify-reporting skill |
+| Online Store pages | `shopify.page_create` / `page_update` | see `references/schema-page.md` |
 | Live analytics (sales, sessions, inventory) | `shopify.analytics_query` | ShopifyQL, same numbers as the Shopify admin |
-| Anything without a typed action (metafields, draft orders, order edits) | `shopify.graphql_query` / `shopify.graphql_mutation` | see shopify-graphql-passthrough |
+| Anything without a typed action (metafields, draft orders, order edits) | `shopify.graphql_query` / `shopify.graphql_mutation` | see `references/graphql-passthrough.md` |
 
 **Read the answer, not just the status.** Compound actions (`product_create`, `product_update`,
 `collection_create`, `bulk_update_status`) return the entity plus `steps[]`. A **207** with

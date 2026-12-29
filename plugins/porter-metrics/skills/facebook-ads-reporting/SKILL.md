@@ -48,3 +48,9 @@ Ratios of a group come from its totals: CTR = clicks / impressions, CPC = spend 
 - `references/attribution-windows.md`: attribution windows
 - `references/fields-and-formats.md`: fields and formats
 - `references/examples.md`: examples
+
+## Checklist
+
+- **Before:** Ask for the account, objective, conversion event and reporting dates if unclear. Use complete days in the account time zone. Fetch spend, impressions, link clicks, selected results and attributed purchase value at one requested level. Fetch reach separately at the report level.
+- **During:** Calculate link CTR as link clicks / impressions, CPC as spend / link clicks, CPM as 1000 × spend / impressions and cost per result as spend / results. Use totals for ratios. Never sum reach across rows.
+- **Answer:** Return a totals row and a table sorted by spend, with dates, currency, attribution setting and missing fields. For a live interactive report use meta-ads-dashboard.

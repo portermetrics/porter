@@ -6,7 +6,7 @@ description: Review Google Ads search terms, find the searches that waste money 
 # Google Ads search terms
 
 1. Agree on two things: the brand names, and what a good result is (target CPA or ROAS). Infer them from the account and confirm only what is doubtful.
-2. Run the analysis with `read_action`. Each one reads its own data, so there is no need to fetch rows first:
+2. Run the analysis with `read_action`, never `execute_action`: none of these changes the account. Each one reads its own data, so there is no need to fetch rows first:
    - `google_ads_analysis.search_term_insights`: the money by type of problem.
    - `google_ads_analysis.search_term_ngrams`: the words that repeat across wasteful searches.
    - `google_ads_analysis.negative_keywords`: the negatives the account already has.

@@ -30,3 +30,9 @@ description: Find and change existing Facebook and Instagram campaigns, ad sets 
 - `references/find-existing.md`: find existing
 - `references/edit-and-delete.md`: edit and delete
 - `references/budgets.md`: budgets
+
+## Checklist
+
+- **Before:** Resolve the exact account and object IDs. Read the current settings and determine whether budget is controlled by the campaign or ad set. Clarify ambiguous names or percentage changes.
+- **During:** Show current and proposed values, currency, timing and affected ads. Check parent status and available controls. For deletion explain the impact and ask explicitly. After approval recheck the original values and stop if they changed. Apply only the approved fields.
+- **Answer:** Read back each object and list requested versus actual settings, failed edits and unchanged items. Do not retry an uncertain write without checking its result.

@@ -65,7 +65,8 @@ headline/description into Microsoft's `AssetLink`/`TextAsset` shape for you.
 See `references/schema-ad-create.md`.
 
 **5. Verify + activate** — `microsoft_ads.campaign_list` / `microsoft_ads.adgroup_list` /
-`microsoft_ads.ad_list` / `microsoft_ads.keyword_list` to confirm, then
+`microsoft_ads.ad_list` / `microsoft_ads.keyword_list` to confirm. Activating spends
+money: show the total budget and wait for a yes of its own, then
 `microsoft_ads.campaign_update`/`microsoft_ads.adgroup_update`/`microsoft_ads.ad_update` with
 `status: "Active"`. To remove, use `microsoft_ads.campaign_delete` / `microsoft_ads.adgroup_delete` /
 `microsoft_ads.ad_delete` / `microsoft_ads.keyword_delete` (real DELETE; deleting an ad group

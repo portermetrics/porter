@@ -28,7 +28,7 @@ discover account → google_ads.budget_create → google_ads.campaign_create →
 **0. Discover the account.** Never invent a customer_id. Call
 `list_accounts(connector="google-ads")` and use the numeric id of the
 target account. `list_accounts(connector="google-ads")` /
-`execute_action(action="google_ads.customer_get", …)` confirm it and
+`read_action(action="google_ads.customer_get", …)` confirm it and
 return `currency_code` + `time_zone` (currency drives the micros math below).
 
 > **NEVER use an MCC / manager account as `customer_id`.** A manager account
@@ -75,6 +75,7 @@ one that is obviously unfinished.
 `google_ads.asset_create_youtube_video`) then create the ad of the right type. See the
 per-channel recipes and `references/creative-assets.md`.
 
-**6. Activate.** Everything is created PAUSED. To launch, `google_ads.campaign_update`
+**6. Activate.** Everything is created PAUSED. Launching spends money: show the total budget
+and wait for a yes of its own. Then `google_ads.campaign_update`
 (and ad group / ad) with `status: ENABLED` — in reverse order (ad → ad group →
 campaign). Leave PAUSED while you verify with `google_ads.*_list` reads.

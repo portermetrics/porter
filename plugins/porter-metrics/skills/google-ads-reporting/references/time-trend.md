@@ -5,7 +5,7 @@ says drove it.
 
 ## The pull
 
-`query_data` with `google_ads_segments_date` plus the base counts — impressions,
+`query_data` with `google_ads_date` plus the base counts — impressions,
 clicks, cost, conversions, conversion value. **Pull counts, not rates**: derive
 every rate yourself, because the native ratio fields are unreliable at the
 account aggregate. See `references/metric-relationships.md`.

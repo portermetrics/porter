@@ -38,7 +38,7 @@ currencies use ×1).
 | $15.00 target CPA | `15000000` |
 
 Always read the account currency first
-(`execute_action(action="google_ads.customer_get", …)` → `currency_code`) so the
+(`read_action(action="google_ads.customer_get", …)` → `currency_code`) so the
 human-facing number you confirm with the user matches.
 
 ### Budget is a separate resource

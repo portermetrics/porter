@@ -11,7 +11,8 @@ bottom.
 `list_accounts(connector="facebook-ads")`. Every row carries
 `connection_status`: `"connected"` (already used in Porter, which
 bills for it) or `"available"` (authorized in the third party but not
-yet registered; billing starts the first time you query it).
+yet registered; billing starts the first time you query it,
+so ask the user before querying one).
 
 When the user named an account ("my Example Store account",
 `act_1234567890`), use

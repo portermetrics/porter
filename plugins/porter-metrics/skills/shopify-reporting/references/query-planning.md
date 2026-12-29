@@ -5,7 +5,7 @@
 - `query_data` on the `shopify` connector: Porter's **ingested** history (orders, line items,
   customers, UTMs), cross-connector blends, hosted reports and schedules. Use it for anything you
   will chart, blend with ads spend, or export.
-- `execute_action(action="shopify.analytics_query", params={"query": "FROM sales SHOW …"})`: **live**
+- `read_action(action="shopify.analytics_query", params={"query": "FROM sales SHOW …"})`: **live**
   ShopifyQL against the store — the exact numbers of the Shopify admin reports, including datasets
   Porter does not ingest (`sessions`, `fulfillments`, `inventory`, `discounts`, `returns`, `payments`,
   `campaign_sales`). Use it to answer "what does my Shopify dashboard say" or to reconcile. Needs the
@@ -59,7 +59,7 @@ window. Pin both sides to explicit dates:
 ```
 query_data(accounts=[ref], metrics=["shopify_orders","shopify_gross_sales_order"],
            date_range={"from":"2026-06-29","to":"2026-07-28"})
-execute_action(action="shopify.analytics_query",
+read_action(action="shopify.analytics_query",
                params={"query": "FROM sales SHOW orders, gross_sales SINCE 2026-06-29 UNTIL 2026-07-28"})
 ```
 

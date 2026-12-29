@@ -16,6 +16,8 @@ execute_action("google_ads_analysis.creative_health", {
 `url_health` maps each final URL to its HTTP status; use `0` for no response.
 Fetching an arbitrary advertiser URL is a different trust boundary from reading
 their Google Ads account, so the action does not do it for you.
+When the user wants it, read each page with `web_scraping.firecrawl_scrape` and take the status
+from its metadata, after telling them how many calls it takes.
 
 Without it the URL leg is reported as **not assessed** — never as healthy. That
 distinction matters: an empty finding that reads as "all pages fine" is worse

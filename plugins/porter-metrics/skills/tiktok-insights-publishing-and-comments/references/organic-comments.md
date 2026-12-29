@@ -3,13 +3,13 @@
 ### Find the video first
 
 Comments hang off a `video_id` = the `item_id` from
-`execute_action(action="tiktok_insights.video_list", params={"fields": "[\"item_id\",\"caption\",\"create_time\",\"comments\"]", "max_count": 20})`
+`read_action(action="tiktok_insights.video_list", params={"fields": "[\"item_id\",\"caption\",\"create_time\",\"comments\"]", "max_count": 20})`
 ("my last video" = the newest `create_time`). `business_id` is auto-filled; never pass it.
 
 ### Read
 
 ```
-execute_action(action="tiktok_insights.comment_list", params={
+read_action(action="tiktok_insights.comment_list", params={
   "video_id": "<item_id>",
   "include_replies": true,        # up to 3 replies inline per comment
   "status": "ALL",                # ALL (default) includes HIDDEN ones; PUBLIC only visible ones
@@ -50,8 +50,7 @@ same `status`/`sort_*`/`cursor`/`max_count`).
 1. `video_list` → the videos in scope (or the one the user named).
 2. `comment_list` per video with `status: "PUBLIC"` and `include_replies: true`.
 3. Read `text` yourself and pick the offensive/spam ones — TikTok does not classify them.
-4. Show the user the list (`username`, `text`) and confirm before hiding, unless they already
-   said "hide them all".
+4. Show the user the list (`username`, `text`) and confirm before hiding.
 5. `comment_hide` with `action: "HIDE"` per comment; answer legitimate questions with
    `comment_reply`.
 6. Mention that hidden comments stay visible to their authors and can be restored with `UNHIDE`.

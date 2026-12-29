@@ -6,7 +6,7 @@ the dollars at risk and its destination.
 ## The call
 
 ```
-execute_action("google_ads_analysis.search_term_performance", {
+read_action("google_ads_analysis.search_term_performance", {
   "brand_terms": ["<brand>"],
   "target_cpa": 45,                       // or "roas_breakeven": 2.5 for ecommerce
   "date_range": {"preset": "last_month"}

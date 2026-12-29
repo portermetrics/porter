@@ -24,16 +24,17 @@ Sign in to Porter in your browser, then ask "connect my Google Ads account". For
 
 - **The Porter server**, at `https://mcp.portermetrics.com/lite-mcp`: marketing data, saved analyses, hosted reports and actions on the platforms you connect.
 - **Skills:** a cross-channel report, comparisons for paid media, social media, organic traffic and stores, and one set per platform to report, audit and manage: Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads, Google Analytics 4, Search Console, Instagram, Facebook Pages, TikTok, LinkedIn Pages, YouTube, Shopify, Stripe and HubSpot. The `porter-metrics` skill covers Porter itself.
-- **Commands:** `/connect`, `/performance`, `/audit`, `/report`, `/export`, `/weekly-report`, `/budget-pacing`, `/seo`, `/social` and `/sales`.
-- **Agents:** an analyst and a change reviewer. Neither of them changes anything.
+- **Commands:** `/connect`, `/performance`, `/audit`, `/report`, `/export`, `/weekly-report`, `/budget-pacing`, `/seo`, `/social` and `/sales`. For Facebook and Instagram ads: `/facebook-ad-library`, `/facebook-audience-analysis`, `/facebook-automated-rules`, `/facebook-budget-pacing`, `/facebook-budget-plan`, `/facebook-change-budget`, `/facebook-competitor-matrix`, `/facebook-competitor-research`, `/facebook-creative-fatigue`, `/facebook-creative-test`, `/facebook-dashboard`, `/facebook-edit-campaign`, `/facebook-fix-error`, `/facebook-lead-forms`, `/facebook-new-campaign`, `/facebook-pause`, `/facebook-placements`, `/facebook-portfolio`, `/facebook-resume`, `/facebook-roas`, `/facebook-special-categories`, `/facebook-targeting`, `/facebook-utm`, `/facebook-video-script`, `/facebook-wasted-spend`.
+- **From Porter's skill gallery:** `ad-creative-test-plan`, `ad-landing-page-outline-builder`, `ga4-ecommerce-dashboard`, `google-ads-ad-relevance-audit`, `google-ads-results-scraper`, `google-serp-scraper`, `landing-page-design`, `landing-page-hero-section-writer`, `linkedin-template-giveaway-post-writer`, `marketing-api-data-audit`, `marketing-data-dictionary`, `meta-ad-library-scraper`, `meta-ads-dashboard`, `meta-ads-utm-builder`, `meta-ads-video-script-writer`, `page-performance-analyzer`, `paid-media-brief-writer`, `report-builder`, `search-terms-audit`, `seo-brief-writer`, `seo-copywriting`, `seo-external-links`, `seo-internal-links`, `seo-page-prioritization`, `seo-topic-research`, `serp-analysis`, `short-form-video-script-interview`, `short-form-video-storyboard`, `social-media-content-brief-writer`, `website-scraper`, `website-seo-analyzer`, `youtube-script-writer`, `youtube-transcript-scraper`.
+- **Agents:** a marketing analyst and a change reviewer, which never change anything, and a Facebook Ads analyst, which changes something only after you approve that exact change.
 
-The plugin runs no code on your computer and has no hooks.
+The plugin installs no programs on your computer and has no hooks. To upload a file, Claude runs one short upload step that sends it to Porter or its file storage, and only for a file you choose.
 
 ## What it can do in your accounts
 
 Porter only reaches the accounts you connect, with the access you grant when you sign in to each platform. Through it, Claude can:
 
-- **Read** performance, campaigns, audiences, orders, customers, contacts, leads and invoices.
+- **Read** performance, campaigns, audiences, orders, customers, contacts, leads and invoices. Stripe is read-only: Porter never charges or refunds.
 - **Create and change** campaigns, ads, budgets, audiences, products, discounts, contacts and deals. Changing budgets or activating ads **spends money** on that platform.
 - **Publish** posts, photos, videos, comments and replies on your social profiles, and reports at a web address.
 - **Send** emails and messages through the tools you connect, scheduled reports by email, and files to Google Drive, Sheets, BigQuery and other destinations you choose.

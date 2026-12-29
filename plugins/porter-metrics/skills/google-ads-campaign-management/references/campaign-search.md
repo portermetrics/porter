@@ -19,4 +19,4 @@ Each step is `execute_action(action="google_ads.<verb>", account_id=<ref>, param
    path1, path2}`. Headlines/descriptions are strings or `{text, pinned_field}`
    for pinning (`HEADLINE_1..3`, `DESCRIPTION_1..2`). path1/path2 live inside the
    RSA, max 15 chars each.
-6. Activate when ready (status ENABLED, reverse order).
+6. Activate only after showing the total budget and getting a yes of its own (status ENABLED, reverse order).

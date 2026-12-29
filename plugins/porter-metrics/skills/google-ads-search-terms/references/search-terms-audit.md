@@ -28,7 +28,7 @@ has conquest campaigns or serves specific regions.
 ## Step 1 — the money, first
 
 ```
-execute_action("google_ads_analysis.search_term_insights", {
+read_action("google_ads_analysis.search_term_insights", {
   "brand_terms": ["<brand>"], "competitor_terms": ["<rival>"],
   "target_cpa": 45, "date_range": {"preset": "last_month"}
 }, account_id="<id>")
@@ -42,8 +42,8 @@ and per-term passes itself, so it needs no prior call. Lead with its
 ## Step 2 — the two recommendation lists
 
 ```
-execute_action("google_ads_analysis.search_term_ngrams", {…same context…}, account_id="<id>")
-execute_action("google_ads_analysis.search_term_performance", {…same context…}, account_id="<id>")
+read_action("google_ads_analysis.search_term_ngrams", {…same context…}, account_id="<id>")
+read_action("google_ads_analysis.search_term_performance", {…same context…}, account_id="<id>")
 ```
 
 `search_term_ngrams` is where the list-level negatives come from — one negative
@@ -54,7 +54,7 @@ carries `dollars_at_risk`.
 ## Step 3 — check before you recommend
 
 ```
-execute_action("google_ads_analysis.negative_keywords", {
+read_action("google_ads_analysis.negative_keywords", {
   "candidates": [{"text": "free", "match": "phrase"}, …]
 }, account_id="<id>")
 ```
@@ -80,10 +80,10 @@ If the user wants it as a report: `draft_report_spec` → a `patch` with the
 search-terms `table` (by `google_ads_search_term`) and the headline, diagnosis
 and action as `text` → `publish_report_spec(draft_id=…, patch=[…])`
 (`get_knowledge`, "report spec reference"); build (`get_knowledge`, "report create static spa") only for what
-the spec cannot express. Publish it in one flow; a chat summary with the report
-offered afterwards is not the deliverable.
+the spec cannot express. Publish it when the user asked for a report or agrees to one,
+and say who can open it.
 
-## Retrying is safe
+## Retries
 
-Every action here is read-only and pulls fresh data. A dropped call can simply be
-repeated — nothing is written to the Google Ads account at any point.
+Every action here is read-only and pulls fresh data. Repeat a dropped call twice at
+most — nothing is written to the Google Ads account at any point.

@@ -5,8 +5,8 @@ bid adjustments that follow.
 
 ## The pull
 
-`query_data` with `google_ads_segments_day_of_week` and
-`google_ads_segments_hour`, plus cost, clicks, conversions and conversion value.
+`query_data` with `google_ads_day_of_week` and
+`google_ads_hour`, plus cost, clicks, conversions and conversion value.
 Pull a window long enough that each cell has volume — a single week gives 168
 cells and almost none of them will be judgeable.
 

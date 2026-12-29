@@ -9,7 +9,7 @@ Covers campaigns, ad groups, ads, audiences and lead forms.
 
 1. Find the account with `list_accounts(connector="tiktok-ads")` and read what exists before changing it.
 2. Get the parameters with `list_actions(action="<action id>")`. Do not guess names or values.
-3. Show what will change: the object, the value now and the new value. When the user already confirmed that exact change, go ahead.
+3. Show what will change: the object, the value now and the new value. For a new campaign, show its total budget and that it starts paused; activating it needs its own yes. Go ahead once the user confirms that exact change; activating, raising a budget and deleting always need a yes after seeing it.
 4. Run reads with `read_action` and changes with `execute_action`, one change at a time.
 5. Read it back once and say what was done.
 

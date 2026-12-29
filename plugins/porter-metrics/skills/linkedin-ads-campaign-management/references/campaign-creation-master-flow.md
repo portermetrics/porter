@@ -42,7 +42,8 @@ share/UGC post: `urn:li:share:<id>` / `urn:li:ugcPost:<id>`). Created
 `intendedStatus=DRAFT`. See `references/schema-creative-create.md`.
 
 **4. Activate.** The whole chain is created DRAFT for safety (DRAFT never serves
-or spends). To launch, partial-update TOP-DOWN: set the group ACTIVE first, then
+or spends). Launching spends money: show the total budget and wait for a yes of its own,
+then partial-update TOP-DOWN: set the group ACTIVE first, then
 the campaign, then the creative — a child cannot be more "live" than its parent
 (e.g. PAUSED/ACTIVE under a DRAFT group is rejected). Use `linkedin_ads.campaigngroup_update`,
 `linkedin_ads.campaign_update` and `linkedin_ads.creative_update` for the transitions. Leave

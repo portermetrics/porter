@@ -28,3 +28,9 @@ Judge an ad only with enough data: at least 1,000 impressions for CTR, and spend
 ## Deliver
 
 Three to five findings ordered by money at stake. For each: the figure, what it means, the action. Close with what could not be verified. Change nothing during an audit.
+
+## Checklist
+
+- **Before:** Inventory campaign objectives, statuses, budgets, optimization events, delivery warnings and active ad sets. Pull the last 28 complete days unless another range is requested. Compare the configured event with the business goal.
+- **During:** Check active campaigns with no delivering ads, mismatched events, budget concentration, duplicate targeting where observable and missing tracking. Separate confirmed errors from possible causes. Route specific delivery errors to troubleshooting.
+- **Answer:** Rank findings by affected spend. For each show object ID, evidence, risk, suggested fix and how to verify it. State which checks could not run.

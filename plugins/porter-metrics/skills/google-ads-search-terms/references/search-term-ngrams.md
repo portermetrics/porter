@@ -6,7 +6,7 @@ themes to expand into keywords or ad groups.
 ## The call
 
 ```
-execute_action("google_ads_analysis.search_term_ngrams", {
+read_action("google_ads_analysis.search_term_ngrams", {
   "brand_terms": ["<brand>", "<product>"],
   "competitor_terms": ["<rival>"],
   "target_cpa": 45,                       // lead-gen; use roas_breakeven for ecommerce

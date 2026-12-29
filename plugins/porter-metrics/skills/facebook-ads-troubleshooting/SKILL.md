@@ -27,3 +27,9 @@ After a failed write, check what exists before repeating it, so nothing is dupli
 
 - `references/error-codes.md`: error codes
 - `references/not-supported.md`: not supported
+
+## Checklist
+
+- **Before:** Collect the affected object ID, exact error text, timestamp and last successful action. Inspect account access, parent and child statuses, schedule, review state and budget. For reporting discrepancies check date range, time zone, attribution and event selection.
+- **During:** Identify the first failing condition. Distinguish missing permissions, unsupported fields and zero results. Check existing objects before suggesting a retry after a timeout. Never retry a creation blindly.
+- **Answer:** Return the error in plain English, evidence, the smallest corrective step and a check that proves recovery. Redact tokens, customer data and payment details.

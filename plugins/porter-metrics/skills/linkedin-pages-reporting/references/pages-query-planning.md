@@ -20,7 +20,7 @@ which is why they so often come back "lifetime only". Use `query_data`:
                date_range={"from": "2026-07-01", "to": "2026-07-31"})
 
 `metrics` and `dimensions` are separate lists — there is no `fields` argument — and
-`date_range` is `{"from", "to"}` or `{"preset": ...}`, never `{"from","to"}`.
+`date_range` is `{"from", "to"}` or `{"preset": ...}`, never a list.
 `accounts` takes the opaque `account_id` strings from `list_accounts`, not account
 dicts you assemble.
 

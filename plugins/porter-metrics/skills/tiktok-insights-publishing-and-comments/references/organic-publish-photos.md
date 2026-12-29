@@ -2,7 +2,7 @@
 
 ### Before the call
 
-1. `execute_action(action="tiktok_insights.publish_settings_get")` → `privacy_level_options`.
+1. `read_action(action="tiktok_insights.publish_settings_get")` → `privacy_level_options`.
    A public account offers `PUBLIC_TO_EVERYONE`, `MUTUAL_FOLLOW_FRIENDS`, `SELF_ONLY`; a
    private account offers `FOLLOWER_OF_CREATOR`, `MUTUAL_FOLLOW_FRIENDS`, `SELF_ONLY`.
    Send only a value from that list.
@@ -32,13 +32,13 @@ Optional: `music_sound_info.music_sound_id` (commercial music library id), `loca
 `location_name` (both, from `tiktok_insights.publish_location_search` with `search_query`).
 
 Response: `data.share_id` (`p_pub_url~v1.…`) → poll exactly like a video:
-`execute_action(action="tiktok_insights.publish_status_get", params={"publish_id": "<share_id>"})`
+`read_action(action="tiktok_insights.publish_status_get", params={"publish_id": "<share_id>"})`
 until `PUBLISH_COMPLETE` (`post_ids[]`, up to 3 min late) / `SEND_TO_USER_INBOX` (draft) /
 `FAILED` (`reason`).
 
 A `share_id` only means TikTok queued the post. Tell the user it is live **only after**
 `PUBLISH_COMPLETE`; until then say it is processing. A `FAILED` with
-`file_format_check_failed` means an image was not JPG/JPEG/WebP: re-host it as JPEG (step 3)
+`file_format_check_failed` means an image was not JPG/JPEG/WebP: upload it again as JPEG with `prepare_upload`
 and publish again.
 
 ### Testing and safety

@@ -86,7 +86,7 @@ is required" / "Missing required field(s): ad_format" otherwise. Read the ad wit
 `tiktok_ads.ad_get` with the id from the create response return the entity (name,
 status, budget, targeting) in `data.list[0]`. Use them instead of a filtered list.
 
-**5. Activate** — flip status with `tiktok_ads.campaign_status_update` /
+**5. Activate** — it spends money: show the total budget and wait for a yes of its own, then flip status with `tiktok_ads.campaign_status_update` /
 `tiktok_ads.adgroup_status_update` / `tiktok_ads.ad_status_update`,
 `operation_status: "ENABLE"`. To delete, use the same actions with
 `operation_status: "DELETE"` (there is no separate delete endpoint).
