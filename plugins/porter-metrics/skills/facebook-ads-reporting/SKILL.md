@@ -5,7 +5,7 @@ description: Answer questions about Facebook and Instagram ads performance - spe
 
 # Facebook Ads reporting
 
-1. Find the account: `list_accounts(connector="facebook-ads", query="<name>")`. If several could match, ask which one.
+1. Find the account: `list_accounts(connector="facebook-ads", query="<name>")`. The same account can be listed once per company, with the same data: any connected one works. If several different accounts could match, ask which one.
 2. Ask for the numbers in one `query_data` call: `metrics`, `dimensions`, `date_range`. Add the `account_currency` dimension so the answer carries its currency. One query usually answers the question.
 3. Answer with the figure first, then the reading. Name the period, the currency and, for ROAS or conversions, the attribution used.
 

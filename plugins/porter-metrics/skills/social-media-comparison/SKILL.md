@@ -17,4 +17,4 @@ description: Compare results across Instagram, Facebook Pages, TikTok, YouTube a
 | Seen by | `reach`, `page_impressions_unique`, `video_reach`, `views`, `impressions` |
 | Reactions | `engagement`, `post_engagement_rate`, `video_likes`, `likes`, `engagements` |
 
-Every `query_data` call names its `connector`. When one source fails, show the others and say which one is missing.
+Every `query_data` call names its `connector`. The same account can be listed once per company, with the same data: any connected one works. When one source fails, show the others and say which one is missing.

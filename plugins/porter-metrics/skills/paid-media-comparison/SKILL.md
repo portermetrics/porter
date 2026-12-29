@@ -18,4 +18,4 @@ description: Compare Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads and Microsof
 | Clicks | `clicks`; `inline_link_clicks` on Meta; `Clicks` on Microsoft |
 | Conversions | `conversions` (Google), the action the campaign optimizes for (Meta), `conversion` (TikTok), `Conversions` (Microsoft) |
 
-Every `query_data` call names its `connector`. When one source fails, show the others and say which one is missing.
+Every `query_data` call names its `connector`. The same account can be listed once per company, with the same data: any connected one works. When one source fails, show the others and say which one is missing.

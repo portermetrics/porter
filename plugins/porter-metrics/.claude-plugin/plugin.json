@@ -1,7 +1,7 @@
 {
   "name": "porter-metrics",
   "displayName": "Porter Metrics",
-  "version": "2.6.1",
+  "version": "2.6.2",
   "license": "LicenseRef-Proprietary",
   "description": "Build a weekly marketing report from Google Ads, Meta Ads, GA4 and Shopify. Compare ad spend, website sessions, orders and revenue with the previous period. Show channel-level performance separately from store totals to avoid double-counting sales.",
   "author": {

@@ -6,7 +6,7 @@ description: "Find Facebook or Instagram ads whose response is declining as expo
 # Facebook Ads creative fatigue
 
 ## Scope
-Find Facebook or Instagram ads whose response is declining as exposure increases. Use the connected Porter Metrics Facebook Ads account. Confirm the account ID first. Check which tools and fields are available. If a required capability is missing, identify it and stop the affected step. Never invent data.
+Find Facebook or Instagram ads whose response is declining as exposure increases. Use the connected Porter Metrics Facebook Ads account. Confirm the account ID first. The same account can be listed once per company, with the same data: any connected one works. Check which tools and fields are available. If a required capability is missing, identify it and stop the affected step. Never invent data.
 
 ## Inputs and checks
 Compare the last two complete seven-day periods by ad and placement. Pull spend, reach, impressions, link clicks and results. Use comparable audiences and note creative or budget changes.

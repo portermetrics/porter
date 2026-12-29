@@ -7,7 +7,7 @@ description: Diagnose Stripe - what changed, why, and what to do about it, order
 
 Work from data and change nothing. Independent reads can run together.
 
-1. MRR and its movements: new, expansion, contraction and churn.
+1. MRR and its movements: new, expansion, contraction and churn. MRR and ARR are daily balances: query them with the `date` dimension and take the last day, never the sum.
 2. Subscriptions canceled, by plan and reason.
 3. Failed payments and past due subscriptions.
 4. Refunds and disputes, as a share of volume.

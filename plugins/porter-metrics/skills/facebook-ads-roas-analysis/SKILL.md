@@ -6,7 +6,7 @@ description: "Calculate purchase ROAS and diagnose changes in attributed revenue
 # Facebook Ads ROAS analysis
 
 ## Scope
-Calculate purchase ROAS and diagnose changes in attributed revenue for Facebook and Instagram ads. Use the connected Porter Metrics Facebook Ads account. Confirm the account ID first. Check which tools and fields are available. If a required capability is missing, identify it and stop the affected step. Never invent data.
+Calculate purchase ROAS and diagnose changes in attributed revenue for Facebook and Instagram ads. Use the connected Porter Metrics Facebook Ads account. Confirm the account ID first. The same account can be listed once per company, with the same data: any connected one works. Check which tools and fields are available. If a required capability is missing, identify it and stop the affected step. Never invent data.
 
 ## Inputs and checks
 Confirm purchase event, value field, attribution window, currency and date range. Fetch purchase value, purchases and spend by campaign. Keep data from different currencies or attribution settings separate.

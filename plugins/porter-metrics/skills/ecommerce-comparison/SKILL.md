@@ -18,4 +18,4 @@ description: Compare sales across Shopify, WooCommerce, Amazon Seller, Amazon Ve
 | Orders | `orders` (Shopify) |
 | Product key | `sku` (Shopify) |
 
-Every `query_data` call names its `connector`. When one source fails, show the others and say which one is missing.
+Every `query_data` call names its `connector`. The same account can be listed once per company, with the same data: any connected one works. When one source fails, show the others and say which one is missing.

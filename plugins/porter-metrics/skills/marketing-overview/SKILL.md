@@ -18,4 +18,4 @@ description: Build a cross-channel marketing report - ad spend, website sessions
 | Traffic | `sessions` by `sessionDefaultChannelGroup` in Google Analytics 4 |
 | Sales | the store's orders and net sales; closed deals in HubSpot; charges in Stripe |
 
-Every `query_data` call names its `connector`. When one source fails, show the others and say which one is missing.
+Every `query_data` call names its `connector`. The same account can be listed once per company, with the same data: any connected one works. When one source fails, show the others and say which one is missing.

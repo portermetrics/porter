@@ -6,7 +6,7 @@ description: "Find Facebook Ads spend without results or above a target cost per
 # Facebook Ads wasted spend audit
 
 ## Scope
-Find Facebook Ads spend without results or above a target cost per acquisition. Use the connected Porter Metrics Facebook Ads account. Confirm the account ID first. Check which tools and fields are available. If a required capability is missing, identify it and stop the affected step. Never invent data.
+Find Facebook Ads spend without results or above a target cost per acquisition. Use the connected Porter Metrics Facebook Ads account. Confirm the account ID first. The same account can be listed once per company, with the same data: any connected one works. Check which tools and fields are available. If a required capability is missing, identify it and stop the affected step. Never invent data.
 
 ## Inputs and checks
 Confirm conversion event, target CPA, attribution window and period. Fetch spend, clicks, results and conversion value by ad set or ad. Identify incomplete tracking and conversions still within the reporting delay.

@@ -5,7 +5,7 @@ description: Answer questions about YouTube channels - views, watch time, retent
 
 # YouTube reporting
 
-1. Find the account: `list_accounts(connector="youtube", query="<name>")`. If several could match, ask which one.
+1. Find the account: `list_accounts(connector="youtube", query="<name>")`. The same account can be listed once per company, with the same data: any connected one works. If several different accounts could match, ask which one.
 2. Ask for the figures in one `query_data` call with `connector="youtube"`: `metrics`, `dimensions` and `date_range`.
 3. Answer with the figure first, then the reading. Name the account and the period.
 
@@ -32,6 +32,6 @@ Names work with or without the `youtube_` prefix. For anything else, search `lis
 
 ## Dates and failures
 
-`date_range` is `{"preset": "last_30_days"}` or `{"from": "2026-01-01", "to": "2026-03-31"}`. `compare_date_range` adds the previous period.
+`date_range` is `{"preset": "last_30_days"}` or `{"from": "2026-01-01", "to": "2026-03-31"}`. `compare_date_range` adds the previous period. When the user gives dates, use exactly those dates and not a preset.
 
 If a query fails, retry it once. If it fails again, remove the last field you added. When even one metric alone fails, offer to reconnect the account.

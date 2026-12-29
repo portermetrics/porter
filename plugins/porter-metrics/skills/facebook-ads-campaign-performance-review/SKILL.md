@@ -6,7 +6,7 @@ description: "Explain why Facebook Ads performance changed between two periods a
 # Facebook Ads campaign performance review
 
 ## Scope
-Explain why Facebook Ads performance changed between two periods and prioritize next actions. Use the connected Porter Metrics Facebook Ads account. Confirm the account ID first. Check which tools and fields are available. If a required capability is missing, identify it and stop the affected step. Never invent data.
+Explain why Facebook Ads performance changed between two periods and prioritize next actions. Use the connected Porter Metrics Facebook Ads account. Confirm the account ID first. The same account can be listed once per company, with the same data: any connected one works. Check which tools and fields are available. If a required capability is missing, identify it and stop the affected step. Never invent data.
 
 ## Inputs and checks
 Confirm the primary result and compare equal complete periods with matching attribution, timezone and currency. Fetch campaign spend, impressions, clicks, results and value. Identify campaigns entering or leaving delivery.

@@ -17,4 +17,4 @@ description: Join Google Search Console and Google Analytics 4 to explain organi
 | Few clicks, many impressions | Improve the title and the position |
 | Few clicks, many key events | Valuable topic: write more about it |
 
-Every `query_data` call names its `connector`. When one source fails, show the others and say which one is missing.
+Every `query_data` call names its `connector`. The same account can be listed once per company, with the same data: any connected one works. When one source fails, show the others and say which one is missing.
