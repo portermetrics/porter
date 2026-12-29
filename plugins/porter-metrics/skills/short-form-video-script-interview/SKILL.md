@@ -1,6 +1,6 @@
 ---
 name: short-form-video-script-interview
-description: Interviews you through a short-form video script: shocking facts, emotion, hook, story outline and checks. You make every call and write the script. Runs on the Porter Metrics MCP.
+description: "Interviews you through a short-form video script: shocking facts, emotion, hook, story outline and checks. You make every call and write the script. Runs on the Porter Metrics MCP."
 ---
 
 # Short-Form Video Script Interview

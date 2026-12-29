@@ -21,7 +21,7 @@ to the encoded URN LinkedIn keys creatives by.
 
 > The creative must reference an EXISTING post URN as `content` — there is no
 > single-call action to author the underlying Direct Sponsored Content inline.
-> Create/identify the share/UGC post first, then pass its URN here.
+> Create/identify the share/UGC post first, then send its URN here.
 
 ### `linkedin_ads.creative_update`
 Partial update — only `intendedStatus` is mutable (enum: ACTIVE, PAUSED,

@@ -1,7 +1,7 @@
 # Manual setup and ad sets
 
 **Building a NEW campaign with `facebook_ads_build.campaign_preview`? None of these reads are yours:**
-pass names (cities + country, interests in English as Meta names them) and the preview resolves them.
+send names (cities + country, interests in English as Meta names them) and the preview resolves them.
 
 **0. Discovery — only the reads the brief needs, all BEFORE the plan, in ONE parallel batch**
 

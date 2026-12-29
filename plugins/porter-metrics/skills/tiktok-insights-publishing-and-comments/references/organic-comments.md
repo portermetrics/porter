@@ -35,7 +35,7 @@ same `status`/`sort_*`/`cursor`/`max_count`).
   `execute_action(action="tiktok_insights.comment_create", params={"video_id": …, "text": "…"})`.
 - **Image instead of text** (reply or top-level): first
   `tiktok_insights.comment_image_upload` (`image_url` Porter-hosted, or `image_base64`; JPG/PNG/WebP
-  ≤5 MB, ≥360×360) → `data.image_uri`, `width`, `height`; then pass `image_uri` +
+  ≤5 MB, ≥360×360) → `data.image_uri`, `width`, `height`; then send `image_uri` +
   `image_width` + `image_height` instead of `text`.
 - **Like / unlike** as the account: `tiktok_insights.comment_like` (`comment_id`, `action`: `LIKE` | `UNLIKE`).
 - **Hide / unhide**: `tiktok_insights.comment_hide` (`comment_id`, `video_id`, `action`: `HIDE` | `UNHIDE`).

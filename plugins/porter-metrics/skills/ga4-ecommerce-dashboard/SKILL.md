@@ -1,6 +1,6 @@
 ---
 name: ga4-ecommerce-dashboard
-description: Builds a GA4 e-commerce dashboard on your own property: purchase funnel, revenue, products, events, channels, landing pages and devices, in a live report. Runs on the Porter Metrics MCP.
+description: "Builds a GA4 e-commerce dashboard on your own property: purchase funnel, revenue, products, events, channels, landing pages and devices, in a live report. Runs on the Porter Metrics MCP."
 ---
 
 # GA4 E-commerce Dashboard

@@ -402,7 +402,7 @@ Porter Metrics MCP tools. Actions run through `execute_action`, or `read_action`
 | Use | Tool | Parameters |
 | --- | --- | --- |
 | Connection check | `whoami` | none |
-| Account | `list_accounts` | connector `google-ads`; query the account name; pass the returned `account_id` unchanged to every later call |
+| Account | `list_accounts` | connector `google-ads`; query the account name; send the returned `account_id` unchanged to every later call |
 | Connect Google Ads | `connect_account` | connector `google-ads`, when `list_accounts` returns none |
 | Coverage | `query_data` | metrics `google_ads_cost_micros`, `google_ads_clicks`, `google_ads_conversions`; dimensions `google_ads_campaign_name`, `google_ads_campaign_advertising_channel_type` |
 | Ad groups | `query_data` | metric `google_ads_cost_micros`; dimensions `google_ads_campaign_name`, `google_ads_ad_group_name`; filter `google_ads_campaign_advertising_channel_type` eq `SEARCH`; order by `google_ads_cost_micros` desc |

@@ -1,6 +1,6 @@
 ---
 name: page-performance-analyzer
-description: Audits one web page before and after it goes live: speed, mobile, URL, canonicals, schema, images, indexing, AI access, duplication and tracking, with a fix list. Runs on the Porter Metrics MCP.
+description: "Audits one web page before and after it goes live: speed, mobile, URL, canonicals, schema, images, indexing, AI access, duplication and tracking, with a fix list. Runs on the Porter Metrics MCP."
 ---
 
 # Page Performance Analyzer

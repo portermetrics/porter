@@ -1,6 +1,6 @@
 ---
 name: meta-ads-dashboard
-description: Builds your own Meta Ads dashboard from Porter's public template: spend, results, campaigns, creatives, funnel and audiences on your account. Runs on the Porter Metrics MCP.
+description: "Builds your own Meta Ads dashboard from Porter's public template: spend, results, campaigns, creatives, funnel and audiences on your account. Runs on the Porter Metrics MCP."
 ---
 
 # Meta Ads Dashboard

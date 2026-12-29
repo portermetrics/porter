@@ -1,6 +1,6 @@
 ---
 name: seo-brief-writer
-description: Turns one topic into an SEO brief: every search with its volume and difficulty, the intents they form, what ranks for each and an ordered roadmap of the pages and videos to build. Runs on the Porter Metrics MCP.
+description: "Turns one topic into an SEO brief: every search with its volume and difficulty, the intents they form, what ranks for each and an ordered roadmap of the pages and videos to build. Runs on the Porter Metrics MCP."
 ---
 
 # SEO Brief Writer

@@ -1,6 +1,6 @@
 ---
 name: website-seo-analyzer
-description: Website spy for any competitor: shows what a site published, updated or removed in a period, tags each page and checks its Google traffic. Runs on the Porter Metrics MCP.
+description: "Website spy for any competitor: shows what a site published, updated or removed in a period, tags each page and checks its Google traffic. Runs on the Porter Metrics MCP."
 ---
 
 # Website SEO Analyzer

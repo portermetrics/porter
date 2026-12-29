@@ -8,7 +8,7 @@
 | `name` | yes | Unique per Page (see collisions). |
 | `questions` | yes | Rules below. |
 | `privacy_policy_url` | yes | Flat param, answers 200. Not a nested `privacy_policy` object. |
-| `follow_up_action_url` | pass it | The schema marks it optional, but Meta has refused forms without it (1892085). Use the brand's site. |
+| `follow_up_action_url` | send it | The schema marks it optional, but Meta has refused forms without it (1892085). Use the brand's site. |
 | `thank_you_title` / `thank_you_body` / `thank_you_button_type` / `thank_you_website_url` / `thank_you_button_text` | no | Porter fills defaults; button type default `VIEW_WEBSITE`. |
 | `is_optimized_for_quality` | no | `true` = higher-intent form with a review step. |
 

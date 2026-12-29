@@ -15,7 +15,7 @@ Porter reads and manages the marketing accounts the user connects. Each main pla
 
 An empty list means nothing is connected yet, not that Porter is broken. Accounts marked `available` have not been used in Porter yet. Querying one takes a place in the user's plan, so say it and ask first.
 
-`whoami` answers whose account this is, which plan is active and how much of the free plan is used. It accepts `whoami(skill="porter-metrics@2.6.2")` and then also says whether a newer version of this plugin exists.
+`whoami` answers whose account this is, which plan is active and how much of the free plan is used. It accepts `whoami(skill="porter-metrics@2.6.3")` and then also says whether a newer version of this plugin exists.
 
 ## Which one do they need
 

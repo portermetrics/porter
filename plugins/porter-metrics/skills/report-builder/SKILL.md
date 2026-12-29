@@ -113,7 +113,7 @@ Get the context that makes the report **relevant**: the business, its channels, 
 | Confirm | Ask the user, **with options**, to confirm any choice you are unsure of. |
 | Top down | Go **top to bottom**: report type, channels and role narrow the use cases offered. |
 | Wording only | Business model and industry set the **KPIs and wording**, never which use cases are offered. |
-| Summary | Show the user a short markdown summary of the plan **to confirm**; pass the JSON below to the next step. |
+| Summary | Show the user a short markdown summary of the plan **to confirm**; send the JSON below to the next step. |
 
 | Choice | Where it comes from | Options | Choice type |
 | --- | --- | --- | --- |

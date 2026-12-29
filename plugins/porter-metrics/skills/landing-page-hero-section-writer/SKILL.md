@@ -1,6 +1,6 @@
 ---
 name: landing-page-hero-section-writer
-description: Writes the hero section of a landing page from your offer and your ad: headline, subheadline, CTA button, points and visual, each line checked against the product. Runs on the Porter Metrics MCP.
+description: "Writes the hero section of a landing page from your offer and your ad: headline, subheadline, CTA button, points and visual, each line checked against the product. Runs on the Porter Metrics MCP."
 ---
 
 # Landing Page Hero Section Writer

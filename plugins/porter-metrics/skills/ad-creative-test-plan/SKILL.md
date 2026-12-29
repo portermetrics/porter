@@ -1,6 +1,6 @@
 ---
 name: ad-creative-test-plan
-description: Turns one paid ad use case into a one-page test plan: case, message, demo, formats, measurement and review decisions, backed by real references. Runs on the Porter Metrics MCP.
+description: "Turns one paid ad use case into a one-page test plan: case, message, demo, formats, measurement and review decisions, backed by real references. Runs on the Porter Metrics MCP."
 ---
 
 # Ad Creative Test Plan

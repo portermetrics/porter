@@ -46,7 +46,7 @@ Run this **before any other step**.
 | Check | Call the Porter Metrics MCP `whoami` tool. A reply with an account means the **connection works**. |
 | Not connected | **Stop the task** and help the user connect: sign in to the Porter connector of this plugin, then run the check again. |
 | Google Ads account | Call `list_accounts` with connector `google-ads`. When it returns no account, **help the user connect** Google Ads with `connect_account`, then run it again. |
-| Several accounts | List them by name and **ask which one** to audit; pass the chosen `account_id` unchanged to every later call. |
+| Several accounts | List them by name and **ask which one** to audit; send the chosen `account_id` unchanged to every later call. |
 | Resume | Continue with [Build the context](#build-the-context) once the **check passes**. |
 | Porter only | Every step runs through the Porter Metrics MCP; the skill **needs no browser** and no other tool. |
 
@@ -433,7 +433,7 @@ Porter Metrics MCP tools. Actions run through `execute_action`, or `read_action`
 | Use | Tool | Parameters |
 | --- | --- | --- |
 | Connection check | `whoami` | none |
-| Account | `list_accounts` | connector `google-ads`; query the account name; pass the returned `account_id` unchanged to every later call |
+| Account | `list_accounts` | connector `google-ads`; query the account name; send the returned `account_id` unchanged to every later call |
 | Connect Google Ads | `connect_account` | connector `google-ads`; only when `list_accounts` returns none |
 | Search terms | `query_data` | metrics `google_ads_cost_micros`, `google_ads_impressions`, `google_ads_clicks`, `google_ads_conversions`, `google_ads_conversions_value`; dimensions `google_ads_search_term`, `google_ads_keyword_info_text`, `google_ads_keyword_info_match_type`, `google_ads_campaign_name`, `google_ads_ad_group_name`; filter `google_ads_campaign_advertising_channel_type` eq `SEARCH`; order by `google_ads_cost_micros` desc; limit 5000; `date_range` preset or from and to; follow `next_cursor` until it is absent |
 | Coverage | `query_data` | metrics `google_ads_cost_micros`, `google_ads_clicks`, `google_ads_conversions`; dimensions `google_ads_campaign_name`, `google_ads_campaign_advertising_channel_type`; same period |

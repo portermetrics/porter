@@ -10,7 +10,7 @@ fits it: a NEW campaign with its ad sets, ads and (for leads) an instant form.
 Meta skills or `list_actions` for schemas, and do not read pages, pixels, forms or cities yourself —
 the preview applies every verified Meta rule and does those reads in the same call.
 
-1. **Account.** `list_accounts(connector="facebook-ads")`; pass its `account_id` ref.
+1. **Account.** `list_accounts(connector="facebook-ads")`; send its `account_id` ref.
 2. **Preview.** `execute_action(action="facebook_ads_build.campaign_preview", account_id=..., params={campaign,
    defaults, lead_form?, conversion?, media, ads, ad_sets})` — the shape is in its `params_schema`. Write
    amounts as the user's number in the account currency (never ×100); one ad set per audience segment;

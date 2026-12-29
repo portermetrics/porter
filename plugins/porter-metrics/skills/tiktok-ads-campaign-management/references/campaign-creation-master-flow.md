@@ -25,7 +25,7 @@ advertiser discovery → identity (authorized TikTok account) → [video|image u
 - For a website objective have the destination `landing_page_url`. For conversions
   have a `pixel_id` + `optimization_event`. The pixel id `adgroup_create` wants is
   the NUMERIC `pixel_id`, not the alphanumeric code Events Manager shows
-  (`<PIXEL_CODE>`): resolve it with `tiktok_ads.pixel_list` (pass the
+  (`<PIXEL_CODE>`): resolve it with `tiktok_ads.pixel_list` (send the
   code as `code`) before creating the ad group.
 - You do NOT pass source_user_id or company_id — `execute_action` resolves identity
   from the signed `account_id` ref. Pass `account_id=<ref>` plus the business params.

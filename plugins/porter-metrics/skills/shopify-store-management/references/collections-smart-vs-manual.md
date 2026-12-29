@@ -18,7 +18,7 @@ Two kinds, chosen at creation and NOT convertible afterwards:
 Both take `title`*, `body_html`, `image_url` (public HTTPS), `sort_order` (`manual`, `best_selling`,
 `alpha_asc`, `alpha_desc`, `price_asc`, `price_desc`, `created`, `created_desc`) and `publish`
 (default **true** — Shopify leaves new collections hidden otherwise, which is never what the user means;
-pass `publish=false` only if they said "hidden" / "draft").
+send `publish=false` only if they said "hidden" / "draft").
 
 `shopify.collection_update(id, …)` edits title / description / image / sort order / `rule_set`
 (replaces ALL rules). `shopify.collection_list` (`query` like `collection_type:smart`, `title:sale*`,

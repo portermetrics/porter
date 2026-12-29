@@ -13,7 +13,7 @@ dimensions `stripe_year_month` / `stripe_week` / `stripe_day_of_week` / `stripe_
 exist on several tables and combine with any of them.
 
 The account ref comes from `list_accounts(connector="stripe")` (one account per
-connected key, `acct_…`); pass it verbatim to `query_data`. There are no Stripe write
+connected key, `acct_…`); send it verbatim to `query_data`. There are no Stripe write
 actions — this connector is read-only.
 
 | Table (`category`) | One row per… | Answers |

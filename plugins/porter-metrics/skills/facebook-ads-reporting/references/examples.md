@@ -17,8 +17,7 @@ cross-connector catalog and are spelled differently there
 
 Filters are `{field, operator, value}` with the
 operator enum `eq|neq|gt|gte|lt|lte|contains|ncontains|in|null|notnull`.
-Porter infers `level` and the breakdown family from the names you
-pass — you never send them.
+Porter infers `level` and the breakdown family from the names you give; you never send them.
 
 **1 — spend by campaign last month**
 

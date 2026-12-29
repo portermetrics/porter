@@ -12,7 +12,7 @@ success (the charge is only settled then).
 | HTTP / TikTok code | reason | fix |
 |---|---|---|
 | 400 / `40001` | `ADVERTISER_NOT_FOUND` | the `advertiser_id` is not one of this connection's accounts — take it from `list_accounts(connector="tiktok-ads")` (`native_account_id`) |
-| 400 / `40002` | `PROMOTION_TYPE_INVALID` | pass `promotion_type` on `tiktok_ads.adgroup_create` (`WEBSITE`, `APP_*`, `LEAD_GENERATION`) — it is required |
+| 400 / `40002` | `PROMOTION_TYPE_INVALID` | send `promotion_type` on `tiktok_ads.adgroup_create` (`WEBSITE`, `APP_*`, `LEAD_GENERATION`) — it is required |
 | 400 / `40002` | `IDENTITY_NOT_SUPPORTED` | use `TT_USER`/`BC_AUTH_TT` or a Spark `tiktok_item_id`, not `CUSTOMIZED_USER` (see `references/identity-requirement.md`) |
 | 400 / `40002` | `IDENTITY_BC_ID_MISMATCH` | a `BC_AUTH_TT` identity needs `identity_authorized_bc_id` (from `tiktok_ads.identity_list`) next to `identity_id` + `identity_type` |
 | 400 / `40002` | `OBJECTIVE_MISMATCH` | optimization_goal / billing_event incompatible with the objective — align per `references/objective-optimization-billing.md` |
