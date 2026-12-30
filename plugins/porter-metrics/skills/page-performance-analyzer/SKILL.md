@@ -283,7 +283,7 @@ The page is **ready for AI agents**. Informational only: it never blocks publish
 | Check | What to do |
 | --- | --- |
 | W1 Forms | Every `<form>` has `toolname`, `tooldescription` and **`toolparamdescription`** on its inputs. |
-| W2 Script tools | A page that registers tools in JavaScript detects `document.modelContext ?? navigator.modelContext`, and every tool with side effects **asks for confirmation**. |
+| W2 Script tools | A page that registers tools in JavaScript checks that the browser offers `modelContext`, and every tool with side effects **asks for confirmation**. |
 | W3 Agentic browsing | When Lighthouse reports **agentic browsing**, record registered tools, schema validity, llms.txt discoverability and accessibility for agents; otherwise Not run. |
 
 ## Tracking

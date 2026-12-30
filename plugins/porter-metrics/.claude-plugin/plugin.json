@@ -1,7 +1,7 @@
 {
   "name": "porter-metrics",
   "displayName": "Porter Metrics",
-  "version": "2.6.4",
+  "version": "2.6.5",
   "license": "LicenseRef-Proprietary",
   "description": "Build a weekly marketing report from Google Ads, Meta Ads, GA4 and Shopify. Compare ad spend, website sessions, orders and revenue with the previous period. Show channel-level performance separately from store totals to avoid double-counting sales.",
   "author": {
@@ -29,6 +29,5 @@
   "privacyPolicyUrl": "https://portermetrics.com/en/privacy-policy/",
   "termsOfServiceUrl": "https://portermetrics.com/en/tos/",
   "supportUrl": "https://help.portermetrics.com/",
-  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp",
-  "mcpServers": "./.mcp.json"
+  "documentationUrl": "https://help.portermetrics.com/en/articles/180-how-to-connect-porter-to-claude-mcp"
 }

@@ -217,7 +217,7 @@ The B-roll is picked by **the line type**, never the topic; the layout says **wh
 | Rule | What to do |
 | --- | --- |
 | Content layout | Pick **one per video** from [Short-form video layouts](#banks): Split for a talk with things to show, Inset for a demo the viewer must follow, Cutout for a keyed recording. Edits: **Full host** and **Screen only**, never side by side; Cutout only for [Change the background](#change-the-background). |
-| Layout per line | Something to explain → **the content layout**; a list, big number or reveal that needs the whole frame → **Inset (PiP)**; a twist or payoff the voice leans on → **Full host**; the CTA → the content layout. |
+| Layout per line | Something to explain → **the content layout**; a list, big number or reveal that needs the whole frame → **Inset (picture in picture)**; a twist or payoff the voice leans on → **Full host**; the CTA → the content layout. |
 | Layout mix | Mix layouts **even when** the brief names one format; one layout held all video gives the eye **nothing new**. |
 | Where layout changes | Change layout **where the beat** or line type changes, never inside a line; a new beat **starts with** a new layout. |
 | Speaker moments | Edits: the hook, the top idea, the twist and the CTA **stay on** the speaker. |
@@ -287,10 +287,10 @@ Start each common moment **from its usual treatment**, then let the line decide;
 | Ironic aside | The aside in soft black and white at the same framing, back to color on the next line; a light sticker and a comic sound fit | Its own clip at normal framing, no zoom, with the **Classic** filter (Greyscale and Ink read too harsh), back to color on the next clip; a light emoji and Boing | Full host |
 | Swear word | The word muted under a beep, its emoji over the speaker and in the caption | The word's clip piece at volume zero under **Beep (machine)**, its emoji entering with Pop | Full host |
 | Negations in a row | Each crossed-out item **stacks on screen** as it is said | One text per item with ❌, **Pop** animation (Stamp starts huge and reads too loud), stacking down the frame, a Pop sound on each | Split; Full host in Edits |
-| List of points | A counter on each point, a transition and a whoosh at each new point, framing back to medium | Counter text per point with Pop, a **Zoom** transition and Whoosh (airy) 8 at each point | Inset (PiP); Full host in Edits |
+| List of points | A counter on each point, a transition and a whoosh at each new point, framing back to medium | Counter text per point with Pop, a **Zoom** transition and Whoosh (airy) 8 at each point | Inset (picture in picture); Full host in Edits |
 | Number or result | A key phrase with the number and a ding on it | Key phrase text with the number, **Pop** animation, Ding (bubbly) | Split; Full host in Edits |
-| Places named | Each name gets **its own visual** on its word: a flag, a pin and the name, a globe, a map | The country's flag emoji, a city as 📍 plus its name in the title preset with Fade In, 🌎 for the world; a Pop on each; a stock map when the user adds one | Inset (PiP); Full host in Edits |
-| Brands or tools named | Each name gets **its real logo** on its word; a passing mention is a logo pop, a list is a row of logos | The logo as a user-supplied overlay **inside a frame** effect; the name in the title preset when no logo is at hand | Inset (PiP), or Full host with a logo pop |
+| Places named | Each name gets **its own visual** on its word: a flag, a pin and the name, a globe, a map | The country's flag emoji, a city as 📍 plus its name in the title preset with Fade In, 🌎 for the world; a Pop on each; a stock map when the user adds one | Inset (picture in picture); Full host in Edits |
+| Brands or tools named | Each name gets **its real logo** on its word; a passing mention is a logo pop, a list is a row of logos | The logo as a user-supplied overlay **inside a frame** effect; the name in the title preset when no logo is at hand | Inset (picture in picture), or Full host with a logo pop |
 | Someone else's words | The quote in black and white, as a memory, back to color when the speaker resumes | The quote's clip with the **Classic** filter, back to color on the next clip | Full host |
 | Call to action | A close-up on **the action word**, with its headline | A **close-up clip** on the action word, with its headline text | Full host, Close-up |
 
@@ -452,7 +452,7 @@ Check the rows **in order** and take **the first whose test passes**. The defaul
 | Question | opens something it does not resolve | Is the answer coming later? Then show nothing that answers it | None | Full host |
 | Object | names a thing: a tool, a page, a link, a product | Does the thing exist? Then show the thing itself | Screenshot / clipping | Split |
 | Quote | reads or refers to a text: a prompt, a message, a sentence | Can the text be shown as it is? Then show it | Screenshot / clipping | Split |
-| Instruction | tells the viewer to do something | Can it be done on a screen? Then show it being done | Screen recording | Screen only or Inset (PiP) |
+| Instruction | tells the viewer to do something | Can it be done on a screen? Then show it being done | Screen recording | Screen only or Inset (picture in picture) |
 | Explanation | describes how something works or why | Can it be drawn? Then draw it | Illustration | Split |
 | Outcome | states a result or a feeling the viewer gets | Is it an idea, not a thing? Then stand in for it | Clip | Split |
 
@@ -518,7 +518,7 @@ A plan uses **two rows per video**: the content layout (Split, Inset or Cutout) 
 | --- | --- |
 | Full host | The speaker fills the 9:16 frame |
 | Split | The speaker in one horizontal band, the content in the other |
-| Inset (PiP) | The content fills the frame, the speaker in a small window in a corner |
+| Inset (picture in picture) | The content fills the frame, the speaker in a small window in a corner |
 | Cutout | The speaker cut out of their background, floating over video, a color or a texture |
 | Split · overlap | A Split where the speaker's head crosses the seam into the content |
 | Card over host | A content card floats over the full-frame speaker, in the lower half; a second card can stack on it |

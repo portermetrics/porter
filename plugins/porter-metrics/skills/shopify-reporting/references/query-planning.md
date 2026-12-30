@@ -13,8 +13,8 @@
 
 ### ShopifyQL breaks down with `GROUP BY` — a bare `BY` is a 400
 
-The grammar is `FROM <schema> SHOW <metrics> [WHERE …] [GROUP BY … | TIMESERIES …] [SINCE …
-UNTIL …] [ORDER BY …] [LIMIT …]`. There is no bare `BY` clause: `FROM sales SHOW net_quantity
+The grammar is `FROM` a schema and `SHOW` its metrics, then, in this order and only if needed:
+`WHERE`, `GROUP BY` or `TIMESERIES`, `SINCE` with `UNTIL`, `ORDER BY` and `LIMIT`. There is no bare `BY` clause: `FROM sales SHOW net_quantity
 **BY** product_title SINCE -7d UNTIL today` fails with HTTP 400 on every dimension and every
 window, while the same query without the clause answers fine — which reads like "grouping is
 broken" and is a keyword away from working.
@@ -24,7 +24,7 @@ FROM sales SHOW net_quantity GROUP BY product_title SINCE -7d UNTIL today ORDER 
 FROM sales SHOW orders, net_sales TIMESERIES day SINCE -30d UNTIL today
 ```
 
-Group with `GROUP BY <dimension>`; break time down with `TIMESERIES <day|week|month>`, not with
+Group with `GROUP BY` and the dimension; break time down with `TIMESERIES day`, `week` or `month`, not with
 `GROUP BY` on a date.
 
 ### The three sales metrics are not interchangeable — and `sales` is NOT gross sales

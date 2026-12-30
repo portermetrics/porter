@@ -19,7 +19,7 @@ Four steps: account, plan, approval, creation.
    "budget": {"mode": "ABO", "daily_amount": 10, "split": "each"}},
  "defaults": {"link": "https://example.com", "cta": "LEARN_MORE"},
  "ad_sets": [{"name": "CO 25-45", "targeting": {"countries": ["CO"], "age_min": 25, "age_max": 45}}],
- "media": {"main": {"url": "https://example.com/image.png"}},
+ "media": {"main": {"url": "<IMAGE_URL>"}},
  "ads": [{"name": "Ad 1", "message": "Primary text", "headline": "Headline", "media": "main"}]}
 ```
 
